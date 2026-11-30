@@ -6,7 +6,7 @@
 
 Moki & Julio · 2026 · version 1.0
 
-**Read** [paper.md](paper.md) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
+**Read** [paper.md](paper.md) · **PDF** [paper.pdf](paper.pdf) · **Re-run** [tools/reproduce.md](tools/reproduce.md) · **Check** [CLAIMS.md](CLAIMS.md) and [SCORECARD.md](SCORECARD.md)
 
 **The magic trick.** Every free massless quantum field of spin up to 1 leaves the same fingerprint on the critical ball of light. A computer proof maps that fingerprint from next to the centre (x = −12) out to x = 12: negative in the core, positive in the shell, with exactly one sign change on that range. Then it reads the fingerprint's effect on the sphere where the gas of light stands still and 2m/r peaks locally (near x ≈ −0.25). There, the slowly growing quantum push raises the ball's peak compactness, toward trapping.
 
