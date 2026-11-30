@@ -4,7 +4,9 @@ title: "The quantum fingerprint on the critical ball of light: a certified one-l
 authors:
   - name: "Moki & Julio"
 version: "1.0"
+date-released: "2026-11-18"
 doi: "10.5281/zenodo.24341256"
+repository-code: "https://github.com/Hashirama1337s/certified-quantum-ball"
 license: CC-BY-4.0
 keywords:
   - critical collapse
