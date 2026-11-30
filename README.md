@@ -16,17 +16,40 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the starting push decides its fate: it becomes a black hole or it flies apart. Exactly on the dividing line sits a special collapse that keeps its shape while it shrinks, the **Evans-Coleman critical solution**. In earlier work we proved that it exists and that it has exactly one way to fall ([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)).
+**The big question.** When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the
+starting push decides whether it becomes a black hole or flies apart. On the dividing line sits a collapse that keeps
+its shape while it shrinks, the **Evans-Coleman critical solution**, which our earlier work proved exists
+([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI
+[10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)) using Einstein's gravity alone.
+Quantum fields add a small extra push. Which way does it push?
 
-That proof used Einstein's gravity alone, with no Planck's constant ħ. In the real world, quantum fields live on the collapsing ball and add a small extra stress. Most of that stress depends on the quantum state the fields are in, which nobody knows here. One piece does not. It is fixed by the shape of spacetime alone, and it grows slowly but without limit as the collapse goes on.
+**The picture.** A tide table and a storm surge. The water at a harbour wall is the tide, fixed by the Moon and Sun and
+printable a year ahead, plus a surge that depends on the weather. The quantum push splits the same way: one part
+depends on the fields' quantum state (the weather), unknown here; the other is fixed by the shape of spacetime alone
+(the tide). We computed the tide. **Where the picture breaks.** This "tide" never ebbs: it grows slowly but
+without limit as the collapse goes on. And we assume the weather shrinks in step with the ball (a self-similar quantum
+state), which nobody has proved exists.
 
-Two earlier results give that piece its form. Zahn proved the general result for scalar fields in 2025. Brady and Ottewill had found the same structure for conformal fields in 1998. On a radiation background that piece is one curvature quantity, the **Bach tensor**, times a positive number that only counts which fields are present. So every free massless field (scalars, massless spin-1/2 fields, photons) presses with the same finger; only how hard it presses differs.
+**The surprise.** The tide has the same pattern for every free massless field of spin up to 1. Zahn proved it for scalar fields in 2025, and
+Brady and Ottewill found the same structure for conformal fields in 1998: on a radiation background, one curvature quantity (the **Bach tensor**)
+times a positive number that counts the fields. Scalars, massless spin-½ fields and photons push alike, only harder or
+softer.
 
-**What we did.** We computed that piece on the proved critical solution with **ball arithmetic**: every number carries a guaranteed error radius, and every rounding goes outward, so the outputs are proved bounds, not estimates. Then we solved for how the collapsing ball answers the push, to first order in ħ, and read the answer at the sphere where 2m/r peaks locally. That reading is the same in every coordinate system, and its sign is **positive**: the push raises the peak compactness, toward trapping.
+**What was missing.** As far as our dated search found (arXiv, INSPIRE and Zenodo, to 18 November 2026), nobody had
+evaluated this piece on the Evans-Coleman solution.
 
-**What we did not do.** We did not prove which way ħ moves the black-hole threshold. That needs the unknown state-dependent part, so we state it as a **conjecture** under named conditions.
+**Where we are.** With **ball arithmetic** (every number carries a guaranteed error radius), the pattern is negative in
+the core and positive in the shell. Read where the gas stands still and the packing 2m/r peaks (2m/r = 1 would trap
+light), its effect is **positive**, Ψ2 = 3.4616358037… (certified to within 3.02 × 10⁻¹²): the push raises the peak compactness, toward
+trapping. All of this assumes that self-similar state. Which way quantum effects move the black-hole threshold itself
+needs the weather and other named conditions, so it stays a **conjecture**. Checked by our own AI-assisted referee seats and a blind second
+program, not peer reviewed; full limits below.
 
-**The idea in one picture.** A fingerprint pressed onto a shrinking balloon: every quantum field uses the same finger and only presses harder or softer. **Where the picture breaks.** The finger also depends on a quantum state, which we assume is itself self-similar. Nobody has proved that such a state exists on this background.
+**Why it matters.** A quantum correction to a collapsing ball now has a proved sign on a proved background (given the
+assumed quantum state), and the missing piece is named exactly: the weather.
+
+**If you want to build on this.** Run the quick replay (about 30 minutes on one core):
+`python tools/reproduce.py --tier quick` ends with `[reproduce] ALL CHECKS PASS`.
 
 ## Start here
 
