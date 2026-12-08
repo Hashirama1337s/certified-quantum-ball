@@ -1,4 +1,4 @@
-# The geometric quantum push on a collapsing ball of light: a computer-assisted proof
+# The geometric quantum push on a collapsing ball of light: a certified proof
 
 **With guaranteed error bars, we computed the part of the quantum push on a collapsing ball of light that geometry alone fixes, and found that it raises the ball's peak compactness, toward trapping, assuming a quantum state whose existence is not proved.**
 
