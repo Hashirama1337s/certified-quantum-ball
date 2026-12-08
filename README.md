@@ -16,39 +16,53 @@ Moki & Julio · 2026 · version 1.0
 
 ## In plain words
 
-**The big question.** When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the
+**The question.** When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the
 starting push decides whether it becomes a black hole or flies apart. On the dividing line sits a collapse that keeps
 its shape while it shrinks, the **Evans-Coleman critical solution**, which our earlier work proved exists
 ([certified-evans-coleman](https://github.com/Hashirama1337s/certified-evans-coleman), DOI
 [10.5281/zenodo.24303877](https://doi.org/10.5281/zenodo.24303877)) using Einstein's gravity alone.
 Quantum fields add a small extra push. Which way does it push?
 
-**The picture.** A tide table and a storm surge. The water at a harbour wall is the tide, fixed by the Moon and Sun and
+**The analogy.** A tide table and a storm surge. The water at a harbour wall is the tide, fixed by the Moon and Sun and
 printable a year ahead, plus a surge that depends on the weather. The quantum push splits the same way: one part
 depends on the fields' quantum state (the weather), unknown here; the other is fixed by the shape of spacetime alone
-(the tide). We computed the tide. **Where the picture breaks.** This "tide" never ebbs: it grows slowly but
-without limit as the collapse goes on. And we assume the weather shrinks in step with the ball (a self-similar quantum
-state), which nobody has proved exists.
+(the tide). We computed the tide. Where the picture breaks: this tide never ebbs, it grows slowly but without limit as
+the collapse goes on. And we assume the weather shrinks in step with the ball (a self-similar quantum state), which
+nobody has proved exists.
 
-**The surprise.** The tide has the same pattern for every free massless field of spin up to 1. Zahn proved it for scalar fields in 2025, and
-Brady and Ottewill found the same structure for conformal fields in 1998: on a radiation background, one curvature quantity (the **Bach tensor**)
-times a positive number that counts the fields. Scalars, massless spin-½ fields and photons push alike, only harder or
-softer.
+**The surprise.** The tide has the same pattern for every free massless field of spin up to 1. Zahn proved it for
+scalar fields in 2025, and Brady and Ottewill found the same structure for conformal fields in 1998: on a radiation
+background, one curvature quantity (the **Bach tensor**) times a positive number that counts the fields. Scalars,
+massless spin-½ fields and photons push alike, only harder or softer. That part is theirs, not new. The twist on the
+ball itself: the pattern is negative in the core and positive in the shell, so on its own it names no single direction
+for the push. A direction appears only where we read its effect, on the sphere where the gas of light stands still.
 
-**What was missing.** As far as our dated search found (arXiv, INSPIRE and Zenodo, to 18 November 2026), nobody had
+**What nobody knew.** As far as our dated search found (arXiv, INSPIRE and Zenodo, to 18 November 2026), nobody had
 evaluated this piece on the Evans-Coleman solution.
 
-**Where we are.** With **ball arithmetic** (every number carries a guaranteed error radius), the pattern is negative in
-the core and positive in the shell. Read where the gas stands still and the packing 2m/r peaks (2m/r = 1 would trap
-light), its effect is **positive**, Ψ2 = 3.4616358037… (certified to within 3.02 × 10⁻¹²): the push raises the peak compactness, toward
-trapping. All of this assumes that self-similar state. Which way quantum effects move the black-hole threshold itself
-needs the weather and other named conditions, so it stays a **conjecture**. Checked by our own AI-assisted referee seats and a blind second
-program, not peer reviewed; full limits below.
+**Where we are.** With **ball arithmetic** (every number carries a guaranteed error radius), the sign map is proved
+from next to the centre (x = −12) out to x = 12, with exactly one sign change. Read where the gas stands still and the
+packing 2m/r peaks (2m/r = 1 would trap light), the effect, called Ψ2, is **positive**: Ψ2 = 3.4616358037… (certified
+to within 3.02 × 10⁻¹²), so the push raises the peak compactness, toward trapping. All of this assumes that
+self-similar state. The tests were sealed (pass rules written down and hashed before the run): of 5 sealed tests, 1
+held and 4 FAILED by item; of their 28 items, 19 held and 9 FAILED. The first sign map FAILED as a covering and held
+when re-tested. The headline number held in all three tests that checked it, and a blind second program agrees with it
+to 6.9 × 10⁻¹² (relative) or better; the conversion factor between the two was found after both numbers existed. One
+bar never held: the tight conservation-width check, so we do not claim that width. Checked by our own referee seats,
+not yet reviewed by a human expert.
 
 **Why it matters.** A quantum correction to a collapsing ball now has a proved sign on a proved background (given the
-assumed quantum state), and the missing piece is named exactly: the weather.
+assumed quantum state), and the missing piece is named exactly: the weather. Which way quantum effects move the
+black-hole threshold itself needs that weather and other named conditions, so it stays a **conjecture**.
 
-**If you want to build on this.** Run the quick replay (about 30 minutes on one core):
+**Magic-trick line.** Every free massless quantum field of spin up to 1 leaves the same fingerprint on the critical
+ball of light, and read at the one sphere where the gas stands still, that fingerprint pushes the ball toward
+trapping.
+
+**Ceiling line.** Conditional on a self-similar quantum state whose existence is not proved; first order in the quantum
+correction only; nothing beyond x = 12 is certified; the threshold direction is a conjecture, not a result.
+
+If you want to build on this, run the quick replay (about 30 minutes on one core):
 `python tools/reproduce.py --tier quick` ends with `[reproduce] ALL CHECKS PASS`.
 
 ## Start here
