@@ -513,7 +513,7 @@ seats are internal checks, not external peer review.
   without proof: Frobenius theory, majorant convergence, Coddington-Levinson for regular singular points, Danskin's
   theorem, the Rouché condition. No step is checked in Lean.
 - **Agreement** between our two instruments and the internal referee's code was checked after the fact (POST HOC).
-- **Review status.** Four internal hostile referee seats on the science (referee-1 on QB1; referee-2 on the QB2 design v1; referee-3 on the QB2 result against the blind seat; referee-4 on the QB2 lemmas v2 and the centre formulas), every fix applied; release-text referee: referee-5, two rounds, final verdict CORRECT WITH FIXES, all fixes applied. Prior-art refresh to 18 November 2026. These are internal checks, not external peer review.
+- **Review status.** Four internal strict referee seats on the science (referee-1 on QB1; referee-2 on the QB2 design v1; referee-3 on the QB2 result against the blind seat; referee-4 on the QB2 lemmas v2 and the centre formulas), every fix applied; release-text referee: referee-5, two rounds, final verdict CORRECT WITH FIXES, all fixes applied. Prior-art refresh to 18 November 2026. These are internal checks, not external peer review.
 
 ## 11. Open doors
 

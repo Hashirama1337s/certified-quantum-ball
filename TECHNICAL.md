@@ -95,7 +95,7 @@ Evans-Coleman is not proved.**
   - A blind second implementation (own formulation, double precision, no enclosure) converts exactly by 30π x_s²/A(x_V) and agrees with Ψ2 to relative 6.9e-12 or better over six runs (QB2c PQ2c-4, HOLD; the conversion was found after both numbers existed).
   - The centre coefficient has the exact closed form c0 = −(2/3)W0(8W0 − 3)e^{−4xc} (QB2b PQ2b-2, HOLD; re-derived independently by an internal referee).
   - An internal referee's independent code reproduces the sonic value to 25 digits and c0 to 22.
-  - Two internal hostile referee rounds were held before any build, and two more on the QB2 results (unit
+  - Two internal strict referee rounds were held before any build, and two more on the QB2 results (unit
     reconciliation; lemmas v2 and centre formulas); their fixes are in the text.
   - An off-shell content null refuses as it must.
   - Clean-room replay (18 November 2026): quick tier 16/16 IDENTICAL; BG2 tier box, outward record and gate IDENTICAL; the 7-hour full tier was not replayed.
@@ -120,7 +120,7 @@ Evans-Coleman is not proved.**
 - **Not the state-dependent part** of the stress tensor.
 - **Not spin > 1.** Spin 1/2 and Maxwell are covered only as conformal fields, through Brady-Ottewill's law.
 - **The two computation routes** agree in 28 comparisons at 19 distinct x. That tests the algebra, not independent physics.
-- Review status: Four internal hostile referee seats on the science (referee-1 on QB1; referee-2 on the QB2 design v1; referee-3 on the QB2 result against the blind seat; referee-4 on the QB2 lemmas v2 and the centre formulas), every fix applied; release-text referee: referee-5, two rounds, final verdict CORRECT WITH FIXES, all fixes applied. Prior-art refresh to 18 November 2026. These are internal checks, not external peer review.
+- Review status: Four internal strict referee seats on the science (referee-1 on QB1; referee-2 on the QB2 design v1; referee-3 on the QB2 result against the blind seat; referee-4 on the QB2 lemmas v2 and the centre formulas), every fix applied; release-text referee: referee-5, two rounds, final verdict CORRECT WITH FIXES, all fixes applied. Prior-art refresh to 18 November 2026. These are internal checks, not external peer review.
 
 ## How it works
 

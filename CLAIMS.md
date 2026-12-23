@@ -7,7 +7,7 @@ CONJECTURE, the release does not assert it. Below the table, a second table name
 number.
 
 Status labels: **CERTIFIED** = computer-assisted enclosure (outward ball arithmetic) from a sealed run; **PROVED** =
-written or exact symbolic proof checked by at least one internal hostile referee seat; **CITED** = taken from an opened
+written or exact symbolic proof checked by at least one internal strict referee seat; **CITED** = taken from an opened
 source (locator in paper.md, References); **REPLICATION** = an independent computation without an enclosure;
 **CONJECTURE** = not derived; **NOT CLAIMED**. Seal ids are the lab ledger's claim hashes (`results/ledger-quantum.json`).
 Every claim holds **in any Hadamard state respecting self-similarity (Zahn eq. 4); existence of such a state on

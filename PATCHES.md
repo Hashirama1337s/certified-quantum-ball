@@ -191,3 +191,10 @@ exactly reversible.
 - 2026-11-18, `tools/canon.py`: `setup_s` (a wall-clock setup time written by `sideways/build-4/l2_lib.py` l.413 via
   `time.time()`) added to the run-time keys. Before this, the clean-room bg2 gate step differed from the shipped
   `b3_C.json` only in `time_s` and `path_info.setup_s`.
+
+## Order of saves, QB1b
+- QB1b (seal 4d3b12ef39) has an ordering slip: `tasks2.py` was last saved at 04:20:11 UTC on 18 November 2026, about
+  two minutes after two of its outputs, `pq8.json` (04:18:11) and `pq6b.json` (04:18:23), had been written; on
+  23 December 2026 the final script was rerun for both outputs and for the controls, with the same results, while the
+  nine sign-map parts, which come from another script (`signmap2.py`) that was not edited after they started, were not
+  rerun on that date.
