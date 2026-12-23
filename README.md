@@ -2,6 +2,8 @@
 
 **With guaranteed error bars, we computed the part of the quantum push on a collapsing ball of light that geometry alone fixes, and found that it raises the ball's peak compactness, toward trapping, assuming a quantum state whose existence is not proved.**
 
+![The quantum nudge: The quantum push on a collapsing ball of light: the part geometry fixes. +3.4616358, toward trapping; assumes a self-similar state.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24341256](brand/doi.svg)](https://doi.org/10.5281/zenodo.24341256) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0
