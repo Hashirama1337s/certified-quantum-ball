@@ -16,7 +16,34 @@ Moki & Julio · 2026 · version 1.0
 
 *The quantum fingerprint across the ball of light. The curve is negative in the core and positive in the shell and crosses zero exactly once; the curve joins 691 certified point values whose error bars are far thinner than the line, and 2261 certified cells fix the sign in between. Nothing beyond x = 12 is certified, and the result holds only in a self-similar quantum state whose existence is not proved.*
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | The part of the quantum push that geometry alone fixes raises the ball's peak compactness, toward trapping: Ψ2 = 3.4616358... |
+| **How sure we are** | Proved with guaranteed error bars, but only if a self-similar quantum state exists, which nobody has proved. Not yet reviewed by a human expert. |
+| **Still open** | The other part of the push, and which way quantum effects move the black-hole threshold. |
+
 ## In plain words
+
+**The question.** A collapsing ball of light can balance exactly between becoming a black hole and flying apart. Our earlier work proved that this balanced collapse exists, using Einstein's gravity alone. Quantum fields add a small extra push. Which way?
+
+**The analogy.** The water at a harbour wall is a tide plus a storm surge. The tide can be printed a year ahead; the surge depends on the weather. The quantum push splits the same way. One part depends on the quantum state, which is the weather. The other is fixed by the shape of space and time alone. We computed the tide.
+
+**The surprise.** The tide has the same pattern for every free massless field of spin up to 1. That was known. On the ball, it is negative in the core and positive in the shell, so a direction appears only where we read its effect: the sphere where the gas stands still.
+
+**What nobody knew.** As far as our dated search found, nobody had worked out this piece on the balanced collapse.
+
+**Where we are.** Read at that sphere, the effect is positive, toward trapping. Of 5 sealed tests, 1 held in full and 4 failed on some items, but the headline number held in all three tests that checked it, and a separate blind program agrees.
+
+**Why it matters.** The missing piece now has an exact name: the quantum state. The effect on the black-hole threshold itself stays a conjecture.
+
+**Magic-trick line.** Light and every other free massless field of spin up to 1 leave one shared fingerprint on the ball. Read where the gas stands still, it points toward trapping.
+
+**Ceiling line.** Everything rests on the assumed state, and only the first-order effect is covered.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** When a ball of light (a gas of radiation) collapses under its own gravity, a tiny change in the
 starting push decides whether it becomes a black hole or flies apart. On the dividing line sits a collapse that keeps
@@ -63,6 +90,8 @@ trapping.
 
 **Ceiling line.** Conditional on a self-similar quantum state whose existence is not proved; first order in the quantum
 correction only; nothing beyond x = 12 is certified; the threshold direction is a conjecture, not a result.
+
+</details>
 
 If you want to build on this, run the quick replay (about 30 minutes on one core):
 `python tools/reproduce.py --tier quick` ends with `[reproduce] ALL CHECKS PASS`.
