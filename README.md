@@ -290,7 +290,7 @@ What this work leaves open, for anyone who wants to take the next step.
   - *Start here:* the response profile h2 and the extended threshold algebra (paper.md, Section 7.4).
   - *Ceiling:* the direction in which Planck's constant moves black-hole formation for radiation.
 - **A self-similar quantum state on this background.** Every theorem here assumes one.
-  - *Status:* open according to Zahn (arXiv:2509.10360), who proves existence on three other backgrounds and argues persistence "though not rigorously".
+  - *Status:* open according to Zahn (arXiv:2509.10360), who constructs such states on three other backgrounds and does not prove existence for general self-similar spacetimes; we found no construction on this background (search of 23 December 2026).
   - *Ceiling:* the condition dropped from every claim in this repository.
 - **Four dimensions against two.** Zahn notes that 2D models have no log term, and Tomasevic and Wu note that "dimensional reduction and quantization do not commute in general".
   - *Status:* UNTESTED observation from this work: we found no earlier comparison of both on the same true critical solution (search of arXiv, INSPIRE and Zenodo to 18 November 2026).
